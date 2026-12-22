@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "ovos-lang-detector-fasttext-plugin"
 dynamic = ["version"]
 description = "average plugin classifications for language detection"
+requires-python = ">=3.11"
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [
