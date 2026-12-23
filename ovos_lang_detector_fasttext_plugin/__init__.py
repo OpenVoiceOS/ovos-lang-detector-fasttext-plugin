@@ -1,6 +1,6 @@
 import fasttext
 from huggingface_hub import hf_hub_download
-from langcodes import standardize_tag
+from linguatag import standardize_lang
 from ovos_plugin_manager.templates.language import LanguageDetector
 from ovos_plugin_manager.templates.language import LanguageDetector
 from ovos_utils import classproperty
@@ -16,12 +16,12 @@ class FastTextLangDetectPlugin(LanguageDetector):
 
     def detect(self, text):
         labels, _ = self.lid.predict(text)
-        return standardize_tag(labels[0].split("__label__")[-1])
+        return standardize_lang(labels[0].split("__label__")[-1])
 
     def detect_probs(self, text):
         labels, probs = self.lid.predict(text, k=5)
         return {
-            standardize_tag(l.split("__label__")[-1]): p
+            standardize_lang(l.split("__label__")[-1]): p
             for l, p in zip(labels, probs)}
 
     @classproperty

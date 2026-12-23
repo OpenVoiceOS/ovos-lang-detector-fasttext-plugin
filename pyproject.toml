@@ -15,7 +15,7 @@ authors = [
 dependencies = [
     "fasttext",
     "huggingface_hub",
-    "langcodes",
+    "linguatag>=7.5.13a1",
     "ovos-plugin-manager>=2.1.0,<4.0.0"
 ]
 
