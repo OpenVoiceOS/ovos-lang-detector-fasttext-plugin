@@ -23,7 +23,7 @@ The plugin calls `hf_hub_download` for this file when it creates a detector. The
 
 The first load needs network access. For a device with no network, load the plugin once while the device is online, as the same user.
 
-Read the [model card](https://huggingface.co/facebook/fasttext-language-identification) for the license of the model.
+The model has the non-commercial license CC BY-NC 4.0, as its [model card](https://huggingface.co/facebook/fasttext-language-identification) states.
 
 ## From a text to a tag
 
@@ -36,7 +36,7 @@ flowchart LR
     E --> F[language tag]
 ```
 
-The model gives a label for each language. The plugin removes the `__label__` prefix and gives the rest to `standardize_tag` of `langcodes`. The result is the language tag.
+Each label of the model joins a language code and a script code, for example `__label__spa_Latn`. The plugin removes the `__label__` prefix and gives the rest to `standardize_tag` of `langcodes`. The result is the language tag: `spa_Latn` becomes `es`, and `arb_Arab` becomes `arb-Arab`.
 
 ## Languages
 

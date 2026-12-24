@@ -8,7 +8,7 @@ verify: python3 docs/check_examples.py
 see: docs/index.md
 -->
 
-This [OpenVoiceOS](https://github.com/OpenVoiceOS) plugin identifies the language of a text. It runs the [fasttext-language-identification](https://huggingface.co/facebook/fasttext-language-identification) model on your device. Facebook AI Research trained this model as a companion to [NLLB](https://github.com/facebookresearch/fairseq/blob/nllb/README.md#lid-model).
+This [OpenVoiceOS](https://github.com/OpenVoiceOS) plugin identifies the language of a text. It runs the [fasttext-language-identification](https://huggingface.co/facebook/fasttext-language-identification) model on your device. Meta released this model as part of the [NLLB](https://github.com/facebookresearch/fairseq/blob/nllb/README.md#lid-model) project.
 
 ## Install
 
@@ -69,4 +69,4 @@ print(clf.detect_probs("olá mundo"))
 
 ## License
 
-The plugin code has the [Apache License 2.0](LICENSE). The model is a separate download. Read its license on the [model card](https://huggingface.co/facebook/fasttext-language-identification) before you use it.
+The plugin code has the [Apache License 2.0](LICENSE). The model is a separate download with the non-commercial license CC BY-NC 4.0, as its [model card](https://huggingface.co/facebook/fasttext-language-identification) states.

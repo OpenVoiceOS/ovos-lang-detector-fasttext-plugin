@@ -30,7 +30,7 @@ The local equivalents:
 
 ```bash
 uv venv && uv pip install --python .venv/bin/python --prerelease=allow -e '.[test]'
-ruff check .
+uvx ruff check .
 python3 docs/check_examples.py
 ```
 
@@ -38,5 +38,5 @@ python3 docs/check_examples.py
 
 - Open pull requests against `dev`.
 - Do not edit `version.py`. The release workflow writes it, and `repo-health.yml` reads it.
-- Import `fasttext` and `huggingface_hub` inside `__init__` of the class. `ovos-plugin-manager` imports each installed plugin class at startup.
-- After a change of a page, `pyproject.toml` or the plugin, run `python3 docs/check_examples.py`. It compares the pages with the source.
+- Import `fasttext` and `huggingface_hub` inside `__init__` of the class. When a process loads one language detector, `ovos-plugin-manager` imports the class of every installed language detector.
+- After a change of a page, `pyproject.toml` or the plugin, run `python3 docs/check_examples.py`, which compares the pages with the source.
