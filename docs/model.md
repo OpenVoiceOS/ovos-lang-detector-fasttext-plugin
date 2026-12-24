@@ -40,7 +40,7 @@ Each label of the model joins a language code and a script code, for example `__
 
 ## Languages
 
-The model sets which languages the detector can name. The plugin holds no list: `available_languages` returns an empty set. The [model card](https://huggingface.co/facebook/fasttext-language-identification) describes the languages.
+The model sets which languages the detector can name. The plugin holds no list: `available_languages` returns an empty set. To get the labels of the model, call `get_labels()` on the `lid` attribute of a detector.
 
 ## Limits
 
